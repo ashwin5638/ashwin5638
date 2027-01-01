@@ -15,7 +15,7 @@ Building AI-powered web and mobile applications with **React, Node.js, MongoDB, 
 ---
 
 ### 👨‍💻 About Me
-- 🎓 **B.Tech in Computer Science & Engineering** (2022–2026) — Sree Chaitanya Institute of Technological Sciences
+- 🎓 **B.Tech in Computer Science & Engineering** (2026) 
 - 💡 Passionate about bridging full-stack development with **real-time AI agents, RAG pipelines, and voice-first interfaces**
 - 🏆 **Game Jam Hyderabad 2026** participant — 48-hour rapid game dev sprint at Bharat Future City
 - 🛠️ Experienced with **MCP (Model Context Protocol)**, automated workflows, and cloud deployment
