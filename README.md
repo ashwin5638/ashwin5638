@@ -2,7 +2,7 @@
 
 # Hi there, I'm Ashwin 👋
 
-### Full-Stack Developer & AI Engineer
+### Full-Stack Developer
 Building AI-powered web and mobile applications with **React, Node.js, MongoDB, and Generative AI**.
 
 📍 Mancherial, Telangana, India  
