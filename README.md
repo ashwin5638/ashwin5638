@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm KV Ashwin 👋
+# Hi there, I'm Ashwin 👋
 
 ### Full-Stack Developer & AI Engineer
 Building AI-powered web and mobile applications with **React, Node.js, MongoDB, and Generative AI**.
